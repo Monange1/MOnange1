@@ -1,10 +1,30 @@
-![Mikiyas — Ideas into working systems. Full-stack development and AI systems.](assets/mikiyas.svg)
+<p align="center">
+  <img src="assets/terminal.svg" width="100%" alt="Mikiyas — animated terminal profile. Full-stack development, AI systems, DAGU, GameZone, Jarvis and EDITH." />
+</p>
 
-### Hi, I'm Mikiyas.
+<p align="center">
+  <b>Full-stack developer. AI systems builder.</b><br>
+  Learning platforms, business software, and tools that connect the pieces.
+</p>
 
-I build software for **learning, business operations, and getting useful work out of AI**. I like projects where the interface is only half the story: offline data, connected devices, background workers, and the workflows that make everything fit together.
+### `$ cat stack.conf`
 
-My approach is simple: understand the problem, reuse what already works, and build what is missing.
+<p>
+  <img src="assets/devicon/typescript.svg" width="40" height="40" alt="TypeScript" title="TypeScript" />&nbsp;
+  <img src="assets/devicon/javascript.svg" width="40" height="40" alt="JavaScript" title="JavaScript" />&nbsp;
+  <img src="assets/devicon/react.svg" width="40" height="40" alt="React" title="React" />&nbsp;
+  <img src="assets/devicon/nodejs.svg" width="40" height="40" alt="Node.js" title="Node.js" />&nbsp;
+  <img src="assets/devicon/python.svg" width="40" height="40" alt="Python" title="Python" />&nbsp;
+  <img src="assets/devicon/postgresql.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL" />&nbsp;
+  <img src="assets/devicon/mongodb.svg" width="40" height="40" alt="MongoDB" title="MongoDB" />&nbsp;
+  <img src="assets/devicon/sqlite.svg" width="40" height="40" alt="SQLite" title="SQLite" />&nbsp;
+  <img src="assets/devicon/git.svg" width="40" height="40" alt="Git" title="Git" />&nbsp;
+  <img src="assets/devicon/linux.svg" width="40" height="40" alt="Linux" title="Linux" />&nbsp;
+</p>
+
+React Native / Expo · Browser extensions · PC / VPS integration
+
+---
 
 ## Selected work
 
@@ -69,24 +89,18 @@ A video dashboard for language immersion. This project explores how a focused in
 </tr>
 </table>
 
-## Explore the code
+### `$ ls public-projects/`
 
-| Project | What it does | Technologies |
-| :--- | :--- | :--- |
-| [OrderFlow](https://github.com/Monange1/OrderFlow) | Restaurant ordering across waiter, kitchen, cashier, and admin workflows. | TypeScript, React, Node.js, Prisma |
-| [Resource Booking](https://github.com/Monange1/Resources-Booking-system) | University room and equipment bookings, student dashboards, and administrative tools. | React, Express, MongoDB, Firebase |
-| [GameZone Hub Recovery](https://github.com/Monange1/GameZoneHubRepair) | Public recovery packages for GameZone Hub venue installations. | Installation and recovery tooling |
+- **[OrderFlow](https://github.com/Monange1/OrderFlow)** — restaurant orders, kitchen updates, cashier payments, and admin tools.
+- **[Resource Booking](https://github.com/Monange1/Resources-Booking-system)** — university room and equipment scheduling.
+- **[GameZone Hub Recovery](https://github.com/Monange1/GameZoneHubRepair)** — recovery packages for venue installations.
 
-## What I work with
+### `$ cat approach.txt`
 
-**Interfaces:** TypeScript, JavaScript, React, React Native / Expo
+```text
+Understand the problem.
+Reuse what already works.
+Build the missing pieces. Test them.
+```
 
-**Systems:** Node.js, Python, PostgreSQL, MongoDB, SQLite
-
-**Delivery:** Git, Linux, browser extensions, testing, and PC / VPS integration
-
-I care about accessible interfaces, useful automation, and keeping the underlying system understandable. My current work brings those interests together through **DAGU, GameZone, and Jarvis**.
-
----
-
-**Let's build something useful.** Explore a repository, open an issue about the project, or [browse my public work](https://github.com/Monange1?tab=repositories).
+[Explore my repositories](https://github.com/Monange1?tab=repositories) · [Design credits](CREDITS.md)
