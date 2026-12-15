@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="Mikiyas — animated terminal profile. Full-stack development, AI systems, DAGU, GameZone, Jarvis and EDITH." />
+  <a href="#selected-work" title="Explore selected work"><img src="assets/terminal.svg" width="100%" alt="Mikiyas — animated terminal profile. Select to explore DAGU, GameZone, Jarvis and EDITH." /></a>
 </p>
 
 <p align="center">
