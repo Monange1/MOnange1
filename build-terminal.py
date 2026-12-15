@@ -29,10 +29,13 @@ for node in root.iter():
   ymap={'112':'132','134':'171','182':'228','224':'268','242':'304','260':'340','290':'398','312':'434','342':'480'}
   if node.get('y') in ymap:node.set('y',ymap[node.get('y')])
   if node.text=='contact --all':node.text='open github.com/Monange1'
+  if node.text=='~':node.set('x','236')
+  if node.text=='$':node.set('x','256')
+  if node.get('x')=='248':node.set('x','286')
   if node.get('y')=='434':
    for c in list(node):node.remove(c)
    node.text='github.com/Monange1'
- if node.tag==tag('rect') and node.get('y')=='330':node.set('y','460');node.set('width','14');node.set('height','24')
+ if node.tag==tag('rect') and node.get('y')=='330':node.set('x','286');node.set('y','460');node.set('width','14');node.set('height','24')
  if node.tag==tag('rect') and node.get('y')=='358':node.set('y','488')
  if node.tag==tag('line') and node.get('y1')=='358':node.set('y1','488');node.set('y2','488')
  if node.get('transform')=='translate(80,373)':node.set('transform','translate(80,503)')
